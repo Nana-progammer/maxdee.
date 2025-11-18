@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maxwell & Dede | December 28, 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home" class="logo">M & D</a>
+            <ul>
+                <li><a href="#details">Details</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#travel">Travel</a></li>
+                <li><a href="#registry">Registry</a></li>
+                <li><a href="#rsvp" class="btn">RSVP</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Maxwell & Dede</h1>
+        <p>Are taking the next step in their journey.</p>
+        <div class="countdown" id="countdown">Loading Countdown...</div>
+        <a href="#rsvp" class="btn">Kindly RSVP</a>
+    </section>
+
+    <section id="details">
+        <h2>The Celebration</h2>
+        <p>We are delighted to invite you to witness our union and celebrate with us across two beautiful locations.</p>
+
+        <div class="event-grid">
+            <div class="event-box">
+                <h3>The Ceremony</h3>
+                <p><strong>Date:</strong> Sunday, December 28, 2025</p>
+                <p><strong>Time:</strong> 11:00 AM</p>
+                <p><strong>Location:</strong> Instabul, Germany</p>
+                <a href="https://www.google.com/maps/place/ISTANBUL+DONER/@5.563878,-0.1843573,188m/data=!3m1!1e3!4m6!3m5!1s0xfdf91bfec324e95:0x2aaef80c6b3bd3f7!8m2!3d5.5647155!4d-0.1812149!16s%2Fg%2F11xtkkn5cw?entry=ttu&g_ep=EgoyMDI1MTAyMC4wIKXMDSoASAFQAw%3D%3D" target="_blank">View Map & Directions </a>
+            </div>
+
+            <div class="event-box">
+                <h3>The Reception</h3>
+                <p>Dinner, Dancing, and Merriment to follow.</p>
+                <p><strong>Time:</strong> Evening (Details to follow)</p>
+                <p><strong>Location:</strong> Iceland</p>
+                <p><strong>Dress Code:</strong> Black Tie</p>
+                <p style="color: var(--color-secondary);">Kindly RSVP by December 10, 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="story">
+        <h2>Our Journey</h2>
+        <p>From our first meeting to the moment we knew forever, our love story has been an adventure. We can't wait to begin our greatest chapter yet!</p>
+        <p style="font-style: italic; margin-top: 20px;">"Two souls with but a single thought, two hearts that beat as one."</p>
+        </section>
+    
+    <section id="travel">
+        <h2>Travel & Logistics</h2>
+        <p>We know this involves international travel, and we want to make it as smooth as possible for you.</p>
+        
+        <div class="event-grid">
+            <div class="event-box">
+                <h3>Germany (Ceremony)</h3>
+                <p>We recommend arriving by December 26th. <a href="#">Click here</a> for our suggested hotel block in Instabul.</p>
+                <p><strong>Travel Note:</strong> Please plan for the journey between Germany and Iceland in the afternoon/evening of the 28th.</p>
+            </div>
+            <div class="event-box">
+                <h3>Iceland (Reception)</h3>
+                <p>The reception venue is easily accessible from [City/Airport]. Please check the <a href="#">Accommodation Page</a> for recommended lodging near the venue.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="registry">
+        <h2>Gift Registry</h2>
+        <p>Your presence is the only gift we require, but if you wish to honor us with a gift, details can be found below.</p>
+        <a href="#" class="btn">View Registry Details</a>
+    </section>
+
+    <section id="rsvp" class="rsvp-section">
+        <h2>Kindly RSVP</h2>
+        <p>Please let us know your plans by the deadline so we can finalize our guest list.</p>
+        
+        <form class="rsvp-form" action="rsvp-handler.php" method="POST">
+            <label for="name">Your Full Name(s):</label>
+            <input type="text" id="name" name="guest_name" required> 
+            
+            <label for="attending">Will you be attending?</label>
+            <select id="attending" name="attending_status" required>
+                <option value="">-- Select an Option --</option>
+                <option value="yes">Joyfully Accepting</option>
+                <option value="no">Regretfully Declining</option>
+            </select>
+            
+            <label for="message">Meal Preference / Dietary Note:</label>
+            <textarea id="message" name="dietary_notes" rows="4"></textarea>
+
+            <button type="submit" class="btn">Submit RSVP</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; Maxwell & Dede. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
